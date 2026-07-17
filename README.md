@@ -10,6 +10,6 @@ python greet.py
 
 This will print a friendly greeting to the console.
 
-## Instalation
+## Installation
 
-No dependencies are required beyond a standard Python 3 instalation.
+No dependencies are required beyond a standard Python 3 installation.
